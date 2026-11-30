@@ -10,7 +10,7 @@ require (
 	github.com/getsops/sops/v3 v3.13.3
 	github.com/go-logr/logr v1.4.4
 	github.com/pkg/errors v0.9.1
-	github.com/sap/component-operator-runtime v0.3.178
+	github.com/sap/component-operator-runtime v0.3.179
 	github.com/sap/go-generics v0.2.81
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.3
