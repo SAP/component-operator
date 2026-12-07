@@ -452,8 +452,8 @@ github.com/ryanuber/go-glob v1.0.0 h1:iQh3xXAumdQ+4Ufa5b25cRpC5TYKlno6hsv6Cb3pkB
 github.com/ryanuber/go-glob v1.0.0/go.mod h1:807d1WSdnB0XRJzKNil9Om6lcp/3a0v4qIHxIXzX/Yc=
 github.com/sap/component-operator-runtime v0.3.180 h1:m12RMWWIt5jhf2ZCTLAH9UcYxkOXgdOIxdHbd+jDBE0=
 github.com/sap/component-operator-runtime v0.3.180/go.mod h1:skSe1TLM6fuuqOa5WEIbKAWlzmNBQlxz8Qlz2yup8HA=
-github.com/sap/go-generics v0.2.81 h1:ZEF6Nl/iJzWfwpDOJ5rsjckvvKwcQ96RW7tpvdqLO+k=
-github.com/sap/go-generics v0.2.81/go.mod h1:iAD53VeyrosoMP2coen4AsGXeUxvDtOodHG8SgP/mrY=
+github.com/sap/go-generics v0.2.82 h1:NLEbYc8Bjc+2pC6wO2mLCrur5eH3SBk81+Rx/OTFrbo=
+github.com/sap/go-generics v0.2.82/go.mod h1:38jBUdop9a9qatmKlPP+zfuRnk6hNGfKlMwW6kXlFY0=
 github.com/sergi/go-diff v1.0.0/go.mod h1:0CfEIISq7TuYL3j771MWULgwwjU+GofnZX9QAmXWZgo=
 github.com/sergi/go-diff v1.4.0 h1:n/SP9D5ad1fORl+llWyN+D6qoUETXNZARKjyY2/KVCw=
 github.com/sergi/go-diff v1.4.0/go.mod h1:A0bzQcvG0E7Rwjx0REVgAGH58e96+X0MeOfepqsbeW4=
